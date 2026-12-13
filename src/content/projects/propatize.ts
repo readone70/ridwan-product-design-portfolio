@@ -1,5 +1,5 @@
 import type { CaseStudy } from "../types";
-import { contra } from "./img";
+import { contra, local } from "./img";
 
 /**
  * Propatize was published on Contra as two projects (manager app + resident app).
@@ -16,7 +16,7 @@ export const propatize: CaseStudy = {
   platforms: ["Web dashboard", "Mobile app"],
   year: "2023–2024",
   accent: { tint: "#e8e9fd", ink: "#4f46e5" },
-  cover: contra("dg4bit0b4b7yb3wodkj3", "Propatize manager dashboard on a laptop"),
+  cover: local("propatize", "cover-dashboard-laptop.webp", "Propatize manager dashboard on a laptop"),
   cardStats: [
     { value: "3", label: "connected products for 2 user groups" },
     { value: "6", label: "modules, from payments to gate access" },

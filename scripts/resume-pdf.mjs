@@ -1,15 +1,18 @@
-// Renders /resume from a production build and prints it to public/resume.pdf
-// with a locally installed Chrome or Edge (headless).
+// Builds the site with RESUME_PRINT=1 (which turns on the private /resume/sheet
+// page), renders that page and prints it to exports/resume-website.pdf
+// with a locally installed Chrome or Edge (headless). The PDF stays out of
+// /public, so it is only shared when you email it to someone who asks.
 //
-// Usage: npm run resume:pdf   (builds first, then runs this script)
+// Usage: npm run resume:pdf
 
 import { spawn, execFileSync } from "node:child_process";
-import { existsSync, statSync } from "node:fs";
+import { existsSync, mkdirSync, statSync } from "node:fs";
 import { resolve } from "node:path";
 
 const PORT = 3123;
-const URL = `http://localhost:${PORT}/resume`;
-const OUT = resolve("public/resume.pdf");
+const URL = `http://localhost:${PORT}/resume/sheet`;
+const OUT = resolve("exports/resume-website.pdf");
+const env = { ...process.env, RESUME_PRINT: "1" };
 
 const candidates = [
   process.env.CHROME_PATH,
@@ -26,8 +29,12 @@ if (!browser) {
   process.exit(1);
 }
 
+mkdirSync(resolve("exports"), { recursive: true });
+execFileSync(process.execPath, ["node_modules/next/dist/bin/next", "build"], { stdio: "inherit", env });
+
 const server = spawn(process.execPath, ["node_modules/next/dist/bin/next", "start", "-p", String(PORT)], {
   stdio: "ignore",
+  env,
 });
 
 async function waitForServer(timeoutMs = 30000) {

@@ -43,3 +43,6 @@ next-env.d.ts
 # local working notes and editor/agent config
 CONTENT-GUIDE.md
 .claude/
+
+# generated résumé PDFs (sent on request, never published)
+/exports/

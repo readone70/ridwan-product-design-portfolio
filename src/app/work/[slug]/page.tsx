@@ -83,7 +83,7 @@ function CaseStudyBody({ p, next }: { p: CaseStudy; next: CaseStudy }) {
             {p.industry} · <T>{p.year}</T>
           </p>
           <h1 className="display mt-4 text-6xl sm:text-8xl">{p.title}</h1>
-          <p className="display mt-6 max-w-3xl text-3xl text-ink-soft sm:text-4xl">{p.headline}</p>
+          <p className="display mt-6 max-w-3xl text-3xl font-medium! text-ink sm:text-4xl">{p.headline}</p>
           <ul className="mt-8 flex flex-wrap gap-2">
             {p.platforms.map((x) => (
               <li key={x} className="rounded-full bg-surface/70 px-3 py-1 text-sm text-ink-soft">{x}</li>
@@ -150,7 +150,7 @@ function CaseStudyBody({ p, next }: { p: CaseStudy; next: CaseStudy }) {
                 ].map(([label, text]) => (
                   <div key={label} className="rounded-2xl p-6" style={{ backgroundColor: tint }}>
                     <p className="eyebrow" style={{ color: ink }}>{label}</p>
-                    <T as="p" className="display mt-3 text-2xl leading-snug">{text}</T>
+                    <T as="p" className="display mt-3 text-2xl leading-snug font-medium!">{text}</T>
                   </div>
                 ))}
               </div>
@@ -325,7 +325,7 @@ function CaseStudyBody({ p, next }: { p: CaseStudy; next: CaseStudy }) {
           <div>
             <p className="eyebrow" style={{ color: next.accent.ink }}>Next case study</p>
             <p className="display mt-4 text-5xl sm:text-6xl">{next.title}</p>
-            <p className="display mt-3 text-2xl text-ink-soft">{next.headline}</p>
+            <p className="display mt-3 text-2xl font-medium! text-ink">{next.headline}</p>
             <span className="mt-8 inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-paper transition-colors group-hover:bg-accent">
               Read case study <span className="transition-transform group-hover:translate-x-1">→</span>
             </span>

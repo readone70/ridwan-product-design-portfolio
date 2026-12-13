@@ -9,3 +9,8 @@ const CONTRA = "https://media.contra.com/image/upload/fl_progressive/c_limit,q_a
 export function contra(id: string, alt: string, caption?: string): Image {
   return { src: `${CONTRA}${id}.webp`, alt, caption };
 }
+
+/** Image served from /public/work/<slug>/. */
+export function local(slug: string, file: string, alt: string, caption?: string): Image {
+  return { src: `/work/${slug}/${file}`, alt, caption };
+}

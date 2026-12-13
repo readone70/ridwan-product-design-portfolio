@@ -8,7 +8,7 @@ export const site: Site = {
   heroTitle:
     "I don't hand off designs.\nI _ship_ products.",
   heroSubtitle:
-    "On Yalla's founding team, I designed the app, ran the engineers and fixed our QA loop. We launched, and users deposited ₦5M. I bring that same ownership to every team I join.",
+    "On Yalla's founding team, I designed the app, ran the engineers and fixed our QA loop. We launched, and users trusted it with ₦5M in deposits in the first two months. I bring that same ownership to every team I join.",
   availability: "Open to product design roles with international teams, remote-first.",
   email: "ridwanslab@gmail.com",
   socials: [
@@ -16,7 +16,7 @@ export const site: Site = {
     { label: "Contra", href: "https://contra.com/ridwan_maruf_jdq89wnh" },
     { label: "Excelia Studio", href: "https://www.exceliastudio.com/" },
   ],
-  resumeUrl: "/resume", // page with a PDF download; regenerate the PDF with `npm run resume:pdf`
+  resumeUrl: "/resume", // request page: visitors email you; generate the PDF to send with `npm run resume:pdf`
 
   principles: [
     {
@@ -75,7 +75,7 @@ export const site: Site = {
       company: "Yalla (founding team)",
       role: "Product Designer & Product Team Co-lead",
       period: "2022",
-      summary: "Designed a non-interest, halal savings and investment app for Nigeria and ran its engineering team day to day, from concept to launch on iOS and Android. Users deposited ₦5M.",
+      summary: "Designed a non-interest, halal savings and investment app for Nigeria and ran its engineering team day to day, from concept to launch on iOS and Android. It reached ₦5M in user deposits in the first two months.",
     },
   ],
 
@@ -91,9 +91,9 @@ export const site: Site = {
 
   about: {
     // Cropped to head and shoulders on purpose: keep arms and hands out of frame.
-    portrait: { src: "/portrait.jpg", alt: "Portrait of Ridwan Maruf" },
+    portrait: { src: "/portrait.png", alt: "Portrait of Ridwan Maruf" },
     intro: [
-      "I'm Ridwan, a product designer focused on mobile products where people handle money, property and purchases.",
+      "I'm Ridwan. I design products people trust.",
       "At Yalla, a halal fintech startup where I was on the founding team, I designed the product and also ran engineering day to day and the QA loop through launch. That shaped how I work: I design with the business model, the build and the launch in mind, not just the screens.",
       "Since then I've designed multi-sided platforms: a property management system for Nigerian estates, and an automotive marketplace for customers, merchants and admins. In both, the hardest problems sat between users rather than inside a single app.",
       "Today I'm a product designer at Stecs, a Shariah-compliant digital bank, which brings the halal-finance problem I first worked on at Yalla full circle. Before that, at ToNote, I designed for remote notarisation and e-signing, another product where people need to trust the screen with something that matters.",

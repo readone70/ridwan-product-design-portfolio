@@ -1,5 +1,5 @@
 import type { CaseStudy } from "../types";
-import { contra } from "./img";
+import { contra, local } from "./img";
 
 export const carbiz: CaseStudy = {
   slug: "carbiz",
@@ -12,7 +12,7 @@ export const carbiz: CaseStudy = {
   platforms: ["Mobile app", "Web app", "Dashboard"],
   year: "2025",
   accent: { tint: "#efe8fc", ink: "#6b3fd4" },
-  cover: contra("zlqzndyxhtdfz3aleeaw", "Carbiz customer app home screen"),
+  cover: local("carbiz", "cover-home-hero.webp", "Carbiz customer app home screen"),
   cardStats: [
     { value: "3", label: "platforms in one ecosystem" },
     { value: "8", label: "core feature areas designed" },
@@ -69,17 +69,17 @@ export const carbiz: CaseStudy = {
       {
         title: "Category-first discovery, with search always in reach",
         body: "The home screen opens with four categories (cars, parts, electronics, oils) so customers start from what they came for, with search and filters fixed at the top. Hot deals show the original price struck through. A wishlist heart on every product card lets people save a big purchase to come back to, which suits a car purchase that takes days or weeks to decide.",
-        image: contra("pa8vfllozrlswdt3tdcb", "Customer home: search, categories and hot deals"),
+        image: local("carbiz", "customer-home.webp", "Customer home: search, categories and hot deals"),
       },
       {
         title: "Show who's selling, up front",
         body: "Every product page names the merchant, with an 'Official Store' badge for verified sellers, before the description. On a marketplace, who sells the item matters as much as the item, especially at car prices.",
-        image: contra("epgw7dsmqukezaavyd3p", "Product detail page with the verified merchant shown up front"),
+        image: local("carbiz", "product-detail.webp", "Product detail page with the verified merchant shown up front"),
       },
       {
         title: "A checkout that matches how people pay",
         body: "The cart puts delivery address, payment method and order summary on one screen. Customers can pay by card, cash or Apple Pay, add a promo code and choose a delivery type. The order summary shows the subtotal, discount and total before they commit.",
-        image: contra("kezxkb4k2quigzpckgp1", "Cart and checkout: delivery address, payment method, order summary and promo code"),
+        image: local("carbiz", "cart-checkout.webp", "Cart and checkout: delivery address, payment method, order summary and promo code"),
       },
       {
         title: "A merchant app built around orders",

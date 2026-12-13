@@ -74,7 +74,7 @@ export const resume = {
       period: "2022",
       context: "Non-interest, halal savings and investment app",
       bullets: [
-        "Took the app from concept to launch on iOS and Android in 12 months; users deposited ₦5M.",
+        "Took the app from concept to launch on iOS and Android in 12 months, reaching ₦5M in user deposits in the first two months.",
         "Reached about 400 users (40% of a 1,000-user target) in the first month after launch.",
         "Ran research with about 30 target users. The most common request, saving for Hajj and Umrah, became a dedicated savings plan.",
         "Managed two engineers day to day and took over QA triage, cutting bug resolution time from 3–4 days to 1–2.",

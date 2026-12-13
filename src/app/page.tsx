@@ -78,24 +78,6 @@ export default function Home() {
             </div>
           </div>
         </Reveal>
-
-        {/* Quick index of the work */}
-        <Reveal delay={240}>
-          <ul className="mt-16 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
-            {projects.map((p) => (
-              <li key={p.slug}>
-                <Link href={`/work/${p.slug}`} className="group flex h-full items-center gap-4 bg-surface p-5 transition-colors hover:bg-paper">
-                  <span className="size-10 shrink-0 rounded-full" style={{ backgroundColor: p.accent.tint, boxShadow: `inset 0 0 0 6px ${p.accent.tint}, inset 0 0 0 20px ${p.accent.ink}` }} aria-hidden />
-                  <span>
-                    <span className="block font-medium">{p.title}</span>
-                    <span className="block text-sm text-muted">{p.industry}</span>
-                  </span>
-                  <span className="ml-auto text-muted transition-transform group-hover:translate-x-1" aria-hidden>→</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </Reveal>
       </Container>
 
       {/* 2. Selected work */}

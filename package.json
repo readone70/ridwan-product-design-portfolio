@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "resume:pdf": "next build && node scripts/resume-pdf.mjs"
+    "resume:pdf": "node scripts/resume-pdf.mjs"
   },
   "dependencies": {
     "next": "16.5.1",

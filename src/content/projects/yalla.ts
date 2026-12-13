@@ -1,5 +1,5 @@
 import type { CaseStudy } from "../types";
-import { contra } from "./img";
+import { local } from "./img";
 
 export const yalla: CaseStudy = {
   slug: "yalla",
@@ -7,14 +7,14 @@ export const yalla: CaseStudy = {
   title: "Yalla",
   headline: "Building a non-interest, halal savings and investment app for Nigeria",
   summary:
-    "Yalla was our startup's answer to a gap in Nigerian fintech: young Muslim professionals who wanted to save and invest the halal way, without interest. I led product design and ran the engineering team day to day. We took it from idea to the App Store and Play Store in a year, and users deposited ₦5M.",
+    "Yalla was our startup's answer to a gap in Nigerian fintech: young Muslim professionals who wanted to save and invest the halal way, without interest. I led product design and ran the engineering team day to day. We took it from idea to the App Store and Play Store in a year, and users deposited ₦5M in the first two months.",
   industry: "Fintech",
   platforms: ["iOS", "Android"],
   year: "2022",
   accent: { tint: "#e2f0e8", ink: "#0b6b47" },
-  cover: contra("goepyqiy5s1lcsc91n8h", "Yalla savings and investment app screens"),
+  cover: local("yalla", "cover-app-screens.webp", "Yalla savings and investment app screens: home, purse, savings and investments"),
   cardStats: [
-    { value: "₦5M", label: "deposited by users" },
+    { value: "₦5M", label: "in user deposits in the first two months" },
     { value: "3–4 → 1–2 days", label: "bug turnaround after I took over QA triage" },
   ],
 
@@ -26,9 +26,9 @@ export const yalla: CaseStudy = {
     { label: "Market", value: "Nigeria" },
   ],
   atAGlance:
-    "In Islamic finance, earning interest (riba) is prohibited. But most savings apps in Nigeria are built on it, so Muslim savers had few options that matched their faith. Yalla offered halal, interest-free savings plans, including a dedicated Hajj and Umrah plan that came from user research, plus halal investments in commodities and mutual funds. As the founding product designer, I designed the app end to end. I also ran the two engineers day to day and took over the QA feedback loop, which halved our bug turnaround time. We launched on both app stores. Users deposited ₦5M, and investors were impressed. The business later wound down because the model for investing deposits profitably within halal rules was never solved. That taught me as much as the launch did.",
+    "In Islamic finance, earning interest (riba) is prohibited. But most savings apps in Nigeria are built on it, so Muslim savers had few options that matched their faith. Yalla offered halal, interest-free savings plans, including a dedicated Hajj and Umrah plan that came from user research, plus halal investments in commodities and mutual funds. As the founding product designer, I designed the app end to end. I also ran the two engineers day to day and took over the QA feedback loop, which halved our bug turnaround time. We launched on both app stores. The app reached ₦5M in user deposits in its first two months, and investors were impressed. The business later wound down because the model for investing deposits profitably within halal rules was never solved. That taught me as much as the launch did.",
   stats: [
-    { value: "₦5M", label: "deposited by users" },
+    { value: "₦5M", label: "in user deposits in the first two months" },
     { value: "~400", label: "users in month one: 40% of a 1,000 target" },
     { value: "50%", label: "faster bug resolution: 3–4 days down to 1–2" },
   ],
@@ -134,7 +134,7 @@ export const yalla: CaseStudy = {
   impact: {
     heading: "Launch, results, and what happened next.",
     body: [
-      "We launched on the App Store and Play Store within the planned year. In the first month we reached about 400 users, 40% of the founder's 1,000-user target, with no elaborate marketing campaign behind the launch. Users went on to deposit ₦5M, and investors were impressed by both the idea and the product.",
+      "We launched on the App Store and Play Store within the planned year. In the first month we reached about 400 users, 40% of the founder's 1,000-user target, with no elaborate marketing campaign behind the launch. In the first two months, users deposited ₦5M, and investors were impressed by both the idea and the product.",
       "Running the build process mattered as much as designing the app. Before I stepped in, QA feedback went through the engineers and stalled. Bugs and improvements took 3–4 days to resolve. I became the single point of contact. I took feedback from the QA tester, turned it into tasks for the right developer, followed up, and reported back. Resolution time dropped to 1–2 days.",
       "App store ratings were mixed, around 3–4 stars. Users loved the idea and the solution but wanted smoother processes and more features. That was a clear roadmap we never got to build.",
       "Yalla later stopped operating. The product worked, but the business model didn't. Without interest, the only way to pay returns was to invest users' money in halal assets profitably, and the founder couldn't find a way to do that at a sustainable margin.",

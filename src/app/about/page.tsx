@@ -3,8 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container, T } from "@/components/content";
 import { Reveal } from "@/components/reveal";
-import { projects } from "@/content/projects";
 import { site } from "@/content/site";
+import { resumeRequestHref } from "@/lib/resume-request";
 
 export const metadata: Metadata = { title: "About" };
 
@@ -33,11 +33,10 @@ export default function AboutPage() {
               </Link>
               {site.resumeUrl && (
                 <a
-                  href="/resume.pdf"
-                  download="Ridwan-Maruf-Resume.pdf"
+                  href={resumeRequestHref}
                   className="rounded-full border border-ink/20 px-6 py-3 font-medium transition-colors hover:border-ink"
                 >
-                  Download résumé (PDF)
+                  Request my résumé
                 </a>
               )}
             </div>
@@ -54,19 +53,6 @@ export default function AboutPage() {
             </div>
           )}
         </div>
-      </Container>
-
-      {/* Industries, taken from the case studies */}
-      <Container className="mt-24">
-        <ul className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
-          {projects.map((p) => (
-            <li key={p.slug} className="bg-surface p-6">
-              <p className="eyebrow" style={{ color: p.accent.ink }}>{p.industry}</p>
-              <p className="display mt-3 text-3xl">{p.title}</p>
-              <p className="mt-2 text-sm leading-relaxed text-ink-soft">{p.headline}</p>
-            </li>
-          ))}
-        </ul>
       </Container>
 
       <Container className="mt-28">
