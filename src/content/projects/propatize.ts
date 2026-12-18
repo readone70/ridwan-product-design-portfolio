@@ -1,5 +1,5 @@
 import type { CaseStudy } from "../types";
-import { contra, local } from "./img";
+import { local } from "./img";
 
 /**
  * Propatize was published on Contra as two projects (manager app + resident app).
@@ -42,7 +42,7 @@ export const propatize: CaseStudy = {
       "Propatize is property management software for gated estates in Nigeria. Estates range from blocks of flats and duplexes to terraces and shops, and a single property company often manages several of them. The platform brings payments, maintenance, resident communication and gate access into one system.",
       "The platform has two audiences who see the same problems from opposite sides. Facility managers need control and visibility across every unit they manage. Residents need convenience, and a reason to trust that management is listening.",
     ],
-    image: contra("clgq7qucqikxg3ek4crg", "Manager dashboard: payments, calendar, request counts, announcements and community posts"),
+    image: local("propatize", "manager-dashboard.webp", "Manager dashboard: payments, calendar, request counts, announcements and community posts"),
   },
 
   problem: {
@@ -76,27 +76,27 @@ export const propatize: CaseStudy = {
       {
         title: "The manager's home screen answers: what needs my attention?",
         body: "Managers land on one dashboard. It shows the payment position (balance, paid, overdue, receivables, debts), maintenance requests counted by status, a calendar, recent announcements and community activity. An estate switcher in the header lets a property company move between estates without logging in again. Everything else is one click away in six modules: Units, Payments, Communication, Community and Access, plus Home.",
-        image: contra("v9rqz4jn0z599oevxan8", "Payments module: expected, paid and outstanding totals, with bills by status"),
+        image: local("propatize", "payments.webp", "Payments module: expected, paid and outstanding totals, with bills by status"),
       },
       {
         title: "A request isn't resolved until the resident says so",
         body: "Residents report an issue with a title, description and photo. Managers update its status (received, in progress, resolved) and chat with the resident in the same thread. But the resident has the final word: they mark the request as resolved in their app, and the manager's view shows that confirmation. The resident's home screen also nudges them to close out pending requests. Because the person who raised a problem confirms its fix, the status can be trusted, which addresses the trust problem directly.",
-        image: contra("rlwvihk76jehyner22p7", "Manager view of a maintenance request: details, photo, chat thread and status timeline"),
+        image: local("propatize", "maintenance-request.webp", "Manager view of a maintenance request: details, photo, chat thread and status timeline"),
       },
       {
         title: "Pay several bills in one go",
         body: "Bills appear on the resident's home screen with clear tags (overdue, debt, upcoming) and a Pay Now button. In the Payment tab, overdue and upcoming bills are listed separately, and residents can tick several bills and pay them together. Checkout shows the total and the service fee before payment, with card or bank transfer. Each payment lands in the same record the manager sees.",
-        image: contra("dlpltwqsducy0kswuc9p", "Resident checkout with total and service fee, next to a request with status timeline and chat"),
+        image: local("propatize", "resident-checkout.webp", "Resident checkout with total and service fee, next to a request with status timeline and chat"),
       },
       {
         title: "Guest invites with a start and end time",
         body: "Instead of managing guests by hand at the gate, residents create a guest invite with the visitor's name, phone number, visitor type, and a start and end time. Access is limited to the window the resident set, so security knows exactly who is expected and when, and managers can monitor guest entries from the Access module.",
-        image: contra("ntpjjzmuzopcoi8za2al", "Resident app: creating a guest invite, and the community feed"),
+        image: local("propatize", "guest-invite-community.webp", "Resident app: creating a guest invite, and the community feed"),
       },
       {
         title: "Guardrails on money and permissions",
         body: "Managers create a bill once, for all units or for a single unit, and choose who pays: tenants or owners. After a bill is issued, only its title and due date can be edited, so payment records can't be quietly rewritten. Property companies can also add team members with access limited to the estates assigned to them. Each member gets full access, or view-only or edit rights module by module.",
-        image: contra("jbzdat5qbhyskbqlydad", "Bill details with edit restrictions, and the announcement composer"),
+        image: local("propatize", "bill-details-announcement.webp", "Bill details with edit restrictions, and the announcement composer"),
       },
     ],
   },
@@ -120,28 +120,28 @@ export const propatize: CaseStudy = {
       {
         title: "Manager web dashboard",
         body: "The control centre. Units holds the register of units, tenants and owners. Payments covers bills, receivables, debts and rent. Communication covers requests and announcements, with a rich-text composer, banners and attachments. There's also a community feed and gate access. Settings covers the company profile, team permissions, bank accounts and the subscription plan.",
-        image: contra("t7ti5kpb5uej9dehxxyy", "Units module: register of units with tenants, zones and unit types"),
+        image: local("propatize", "units.webp", "Units module: register of units with tenants, zones and unit types"),
       },
       {
         title: "Manager mobile app",
         body: "A companion for managers on the move. It shows dues collected against dues pending, and gives quick access to requests, debts and expected guests, with request statuses updatable from the phone.",
-        image: contra("fdzmintqkjejycpv5otc", "Manager mobile app, resident home screen and request detail"),
+        image: local("propatize", "mobile-apps.webp", "Manager mobile app, resident home screen and request detail"),
       },
       {
         title: "Resident mobile app",
         body: "Four tabs cover what residents do most: Home, Payment, Request and Access. Home shows bills due, pending requests and announcements, with shortcuts to Community, Service, Market and Buy Power for prepaid electricity.",
-        image: contra("bc0gye4gzh4cnrvwvoer", "Resident app: home screen and checkout"),
+        image: local("propatize", "resident-home-checkout.webp", "Resident app: home screen and checkout"),
       },
       {
         title: "Team and permissions",
         body: "Property companies add staff, assign them to specific estates, and control what each person can view or edit.",
-        image: contra("shqxdi0ak8bex3s6ku8j", "Settings: bank details, and a team member's assigned estates and access permissions"),
+        image: local("propatize", "settings.webp", "Settings: bank details, and a team member's assigned estates and access permissions"),
       },
     ],
     gallery: [
-      contra("z83swqy9lo5cbs9an5ga", "Resident home: bills tagged overdue and debt, with Pay Now"),
-      contra("ib4bjzwfyszatxjmkubf", "Resident home with pending-request nudge, and paying several bills at once"),
-      contra("klo6pq5cyzzy1ywnmdvy", "Resident app screens: requests, invites, community, payments and checkout"),
+      local("propatize", "resident-home-bills.webp", "Resident home: bills tagged overdue and debt, with Pay Now"),
+      local("propatize", "resident-home-requests.webp", "Resident home with pending-request nudge, and paying several bills at once"),
+      local("propatize", "resident-app-screens.webp", "Resident app screens: requests, invites, community, payments and checkout"),
     ],
   },
 

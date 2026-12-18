@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { hasGallery } from "@/content/gallery";
 import { site } from "@/content/site";
 import { Container, MaybeLink, T, isTodo } from "./content";
 
@@ -9,17 +10,19 @@ export function SiteHeader() {
         <Link href="/" className="group flex items-center gap-2.5">
           <span
             aria-hidden
-            className="grid size-8 place-items-center rounded-full bg-ink text-[0.7rem] font-semibold text-paper transition-transform group-hover:rotate-[-8deg]"
+            className="grid size-8 shrink-0 place-items-center rounded-full bg-ink text-[0.7rem] font-semibold text-paper transition-transform group-hover:rotate-[-8deg]"
           >
             RM
           </span>
-          <span className="font-medium">{site.name}</span>
+          {/* Phones show only the monogram, to leave room for the nav */}
+          <span className="font-medium max-sm:sr-only">{site.name}</span>
         </Link>
-        <nav aria-label="Main" className="flex items-center gap-5 text-sm sm:gap-7">
+        <nav aria-label="Main" className="flex items-center gap-3.5 text-sm sm:gap-7">
           <Link href="/#work" className="link">Work</Link>
+          {hasGallery && <Link href="/more" className="link">More</Link>}
           <Link href="/about" className="link">About</Link>
           {site.resumeUrl && <MaybeLink href={site.resumeUrl}>Résumé</MaybeLink>}
-          <Link href="/#contact" className="link sm:hidden">Contact</Link>
+          <Link href="/#contact" className="link max-[359px]:hidden sm:hidden">Contact</Link>
           <Link
             href="/#contact"
             className="hidden rounded-full bg-ink px-4 py-2 text-paper transition-colors hover:bg-accent sm:inline-block"

@@ -336,7 +336,7 @@ function CaseStudyBody({ p, next }: { p: CaseStudy; next: CaseStudy }) {
               alt=""
               width={2100}
               height={1575}
-              sizes="(max-width: 768px) 100vw, 560px"
+              sizes="(max-width: 768px) 115vw, 640px"
               className="aspect-[4/3] h-auto w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
             />
           </div>

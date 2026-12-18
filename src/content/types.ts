@@ -1,3 +1,5 @@
+import type { StaticImageData } from "next/image";
+
 /**
  * Content model for the portfolio.
  *
@@ -94,6 +96,32 @@ export type CaseStudy = {
 
   deliverables: string[];
   links?: { label: string; href: string }[];
+};
+
+/** One piece of work on the More page: an image, with no case study behind it. */
+export type GalleryItem = {
+  /** Leave out to show the image on its own. */
+  title?: string;
+  image: StaticImageData;
+  alt: string;
+  /** Short line under the title, e.g. "Mobile app · 2024". */
+  note?: string;
+  /** Live site or project link. The whole card links to it. */
+  href?: string;
+  /** Span the full width instead of one column. Wide images are never cropped. */
+  wide?: boolean;
+  /** Which part to keep when the section crops, as a CSS object-position. Default: centre. */
+  focus?: string;
+};
+
+export type GallerySection = {
+  id: string; // used for the jump link, e.g. /more#brand
+  title: string;
+  /** Crop images to the same 7:5 shape, so titles in a row line up. */
+  crop?: boolean;
+  /** Columns on large screens. Default: 2. */
+  columns?: 2 | 3;
+  items: GalleryItem[];
 };
 
 export type ExperienceItem = {

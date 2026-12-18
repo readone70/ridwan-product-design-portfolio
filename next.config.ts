@@ -5,9 +5,11 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   images: {
-    // Temporary: case study images are served from Contra's CDN until they are
-    // moved into /public.
-    remotePatterns: [{ protocol: "https", hostname: "media.contra.com", pathname: "/image/upload/**" }],
+    // The source files are already compressed, so the default of 75 visibly
+    // softens UI text. With one entry, every <Image> uses it.
+    qualities: [95],
+    // Defaults plus 2560, which full-width images need on high-resolution screens.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 2560, 3840],
   },
   turbopack: {
     rules: {

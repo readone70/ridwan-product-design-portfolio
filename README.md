@@ -21,9 +21,10 @@ All copy lives in typed files in `src/content/`, so no page code needs to change
 | --- | --- |
 | Name, headline, contact links, experience, About page | `src/content/site.ts` |
 | Case studies | `src/content/projects/*.ts` |
+| More page (images without a case study) | `src/content/gallery.ts`, with images in `src/assets/gallery/` |
 | Résumé wording | `src/content/resume.ts` |
 
-After changing the résumé, regenerate the PDF (needs Chrome or Edge installed) and commit `public/resume.pdf`:
+After changing the résumé, regenerate the PDF (needs Chrome or Edge installed). It is saved to `exports/`, which is not committed or published:
 
 ```bash
 npm run resume:pdf

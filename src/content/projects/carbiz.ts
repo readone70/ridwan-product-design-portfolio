@@ -1,5 +1,5 @@
 import type { CaseStudy } from "../types";
-import { contra, local } from "./img";
+import { local } from "./img";
 
 export const carbiz: CaseStudy = {
   slug: "carbiz",
@@ -84,7 +84,7 @@ export const carbiz: CaseStudy = {
       {
         title: "A merchant app built around orders",
         body: "Merchants land on a dashboard with revenue, products sold and customers, followed by recent orders. Each order shows its payment status, delivery status and payment channel, and the merchant can add the delivery rider's details, so fulfilment happens in the app rather than over the phone.",
-        image: contra("qbj2ciiulqfjbnjoqgcr", "Merchant dashboard and order details with payment status, delivery status and rider info"),
+        image: local("carbiz", "merchant-dashboard.webp", "Merchant dashboard and order details with payment status, delivery status and rider info"),
       },
     ],
   },
@@ -99,7 +99,7 @@ export const carbiz: CaseStudy = {
       {
         title: "Merchant web app",
         body: "Self-serve sign-up, a sales dashboard, product listing (category, price, stock, size, colour, photos), order management with payment and delivery status, and payouts.",
-        image: contra("iq0lqbx1uml6tqwewwik", "Merchant sign-up and product listing form"),
+        image: local("carbiz", "merchant-signup.webp", "Merchant sign-up and product listing form"),
       },
       {
         title: "Admin dashboard",
