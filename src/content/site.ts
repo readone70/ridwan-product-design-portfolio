@@ -44,7 +44,7 @@ export const site: Site = {
       company: "Stecs",
       role: "Product Designer",
       period: "2026 – Present",
-      summary: "Redesigned the savings vault flow for Stecs, a non-interest digital banking app for Nigeria covering payments, savings vaults and ethical investments.",
+      summary: "Redesigned the savings vault flow for Stecs, an ethical and interest-free digital banking app for Nigeria covering payments, savings vaults and investments.",
     },
     {
       company: "Excelia Studio",
@@ -74,7 +74,7 @@ export const site: Site = {
       company: "Yalla (founding team)",
       role: "Product Designer & Product Team Co-lead",
       period: "2022",
-      summary: "Designed a non-interest savings and investment app for Nigeria and ran its engineering team day to day, from concept to launch on iOS and Android. It reached ₦5M in user deposits in the first two months.",
+      summary: "Designed an ethical and interest-free savings and investment app for Nigeria and ran its engineering team day to day, from concept to launch on iOS and Android. It reached ₦5M in user deposits in the first two months.",
     },
   ],
 
@@ -93,9 +93,9 @@ export const site: Site = {
     portrait: { src: "/portrait.png", alt: "Portrait of Ridwan Maruf" },
     intro: [
       "I'm Ridwan. I design products people trust.",
-      "At Yalla, a non-interest fintech startup where I was on the founding team, I designed the product and also ran engineering day to day and the QA loop through launch. That shaped how I work: I design with the business model, the build and the launch in mind, not just the screens.",
+      "At Yalla, an ethical and interest-free fintech startup where I was on the founding team, I designed the product and also ran engineering day to day and the QA loop through launch. That shaped how I work: I design with the business model, the build and the launch in mind, not just the screens.",
       "Since then I've designed multi-sided platforms: a property management system for Nigerian estates, and an automotive marketplace for customers, merchants and admins. In both, the hardest problems sat between users rather than inside a single app.",
-      "Today I'm a product designer at Stecs, a non-interest digital bank, which brings the non-interest finance problem I first worked on at Yalla full circle. Before that, at ToNote, I designed for remote notarisation and e-signing, another product where people need to trust the screen with something that matters.",
+      "Today I'm a product designer at Stecs, an ethical and interest-free digital bank, which brings the finance problem I first worked on at Yalla full circle. Before that, at ToNote, I designed for remote notarisation and e-signing, another product where people need to trust the screen with something that matters.",
       "I'm looking to bring that experience to a product team building at scale, especially in fintech, proptech or marketplaces.",
     ],
     skills: [

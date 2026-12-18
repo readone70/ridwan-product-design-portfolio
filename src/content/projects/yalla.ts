@@ -5,7 +5,7 @@ export const yalla: CaseStudy = {
   slug: "yalla",
   order: 1,
   title: "Yalla",
-  headline: "Building a non-interest savings and investment app for Nigeria",
+  headline: "Building an ethical and interest-free savings and investment app for Nigeria",
   summary:
     "Yalla was our startup's answer to a gap in Nigerian fintech: young Muslim professionals who wanted to save and invest without interest. I led product design and ran the engineering team day to day. We took it from idea to the App Store and Play Store in a year, and users deposited ₦5M in the first two months.",
   industry: "Fintech",
@@ -26,7 +26,7 @@ export const yalla: CaseStudy = {
     { label: "Market", value: "Nigeria" },
   ],
   atAGlance:
-    "Many Muslim savers in Nigeria avoid earning interest because of their faith. But most savings apps are built on it, so they had few options that worked for them. Yalla offered non-interest savings plans, including a dedicated Hajj and Umrah plan that came from user research, plus non-interest investments in commodities and mutual funds. As the founding product designer, I designed the app end to end. I also ran the two engineers day to day and took over the QA feedback loop, which halved our bug turnaround time. We launched on both app stores. The app reached ₦5M in user deposits in its first two months, and investors were impressed. The business later wound down because the model for investing deposits profitably without interest was never solved. That taught me as much as the launch did.",
+    "Many Muslim savers in Nigeria avoid earning interest because of their faith. But most savings apps are built on it, so they had few options that worked for them. Yalla offered ethical and interest-free savings plans, including a dedicated Hajj and Umrah plan that came from user research, plus investments in commodities and mutual funds. As the founding product designer, I designed the app end to end. I also ran the two engineers day to day and took over the QA feedback loop, which halved our bug turnaround time. We launched on both app stores. The app reached ₦5M in user deposits in its first two months, and investors were impressed. The business later wound down because the model for investing deposits profitably without interest was never solved. That taught me as much as the launch did.",
   stats: [
     { value: "₦5M", label: "in user deposits in the first two months" },
     { value: "~400", label: "users in month one: 40% of a 1,000 target" },
@@ -42,10 +42,10 @@ export const yalla: CaseStudy = {
   },
 
   problem: {
-    heading: "Good savings apps existed, but none were non-interest.",
+    heading: "Good savings apps existed, but none were ethical and interest-free.",
     body: [
-      "Our users didn't need persuading to save. They were already disciplined savers with banking and fintech apps on their phones. What they lacked was a non-interest option that felt as easy and trustworthy as the apps they already used.",
-      "That set a high bar. Yalla had to match the speed and polish of established fintech apps, explain how non-interest returns work, honestly and simply, and earn enough trust for people to hand over real money.",
+      "Our users didn't need persuading to save. They were already disciplined savers with banking and fintech apps on their phones. What they lacked was an ethical and interest-free option that felt as easy and trustworthy as the apps they already used.",
+      "That set a high bar. Yalla had to match the speed and polish of established fintech apps, explain how interest-free returns work, honestly and simply, and earn enough trust for people to hand over real money.",
     ],
     userNeed:
       "Save and invest regularly in a way that fits my faith, in an app as easy to use as the fintech apps I already trust.",
@@ -56,10 +56,10 @@ export const yalla: CaseStudy = {
   research: {
     heading: "Thirty conversations with people who already save.",
     body: [
-      "With no research budget, I combined interviews, a survey and informal conversations to reach about 30 people in our target group. I asked how they saved today, which apps they used, and what they would want from a non-interest alternative.",
+      "With no research budget, I combined interviews, a survey and informal conversations to reach about 30 people in our target group. I asked how they saved today, which apps they used, and what they would want from an ethical and interest-free alternative.",
     ],
     insights: [
-      "The demand was real and specific. People weren't avoiding savings apps, they were avoiding interest. Being non-interest was the reason to switch, not a nice-to-have.",
+      "The demand was real and specific. People weren't avoiding savings apps, they were avoiding interest. Being interest-free was the reason to switch, not a nice-to-have.",
       "They were experienced fintech users. Familiar fintech apps set their expectations, so any extra friction would feel like a step backwards. Yalla's flows had to be at least as simple.",
       "Saving had a purpose beyond returns. People were excited about the product, and the most common question from interviewees was whether they could save towards Hajj or Umrah. For many users, a savings goal mattered as much as the return on it. We later added Hajj and Umrah savings as a dedicated plan option as a direct result.",
     ],
@@ -67,7 +67,7 @@ export const yalla: CaseStudy = {
 
   decisions: {
     heading: "Key decisions.",
-    intro: "A non-interest finance app has to balance ease of use, trust, regulation and faith. These decisions shaped Yalla most.",
+    intro: "An ethical and interest-free finance app has to balance ease of use, trust, regulation and faith. These decisions shaped Yalla most.",
     items: [
       {
         title: "Verify identity up front, at sign-up",
@@ -77,13 +77,13 @@ export const yalla: CaseStudy = {
       },
       {
         title: "Show returns as a percentage, with an honest disclaimer",
-        body: "Investment returns were shown as a percentage, next to a clear statement that returns are not guaranteed and that the value of an investment may go up or down. Non-interest products can't pay a fixed rate. Returns come from real assets like commodities and mutual funds, so a fixed naira projection would have overpromised, and could have read as interest by another name. The percentage gave users a fair way to compare plans without implying a guarantee.",
+        body: "Investment returns were shown as a percentage, next to a clear statement that returns are not guaranteed and that the value of an investment may go up or down. Interest-free products can't pay a fixed rate. Returns come from real assets like commodities and mutual funds, so a fixed naira projection would have overpromised, and could have read as interest by another name. The percentage gave users a fair way to compare plans without implying a guarantee.",
         alternatives:
           "Projecting a naira amount ('you'll earn ₦X'). It's more motivating, but it reads as a promise we couldn't keep.",
       },
       {
         title: "Telling users plainly where their money goes",
-        body: "We made the non-interest promise in plain language: deposits were invested only in non-interest assets, such as commodities and non-interest mutual funds. We kept it to a simple statement users could understand at a glance, rather than financial or religious terminology.",
+        body: "We made the ethical and interest-free promise in plain language: deposits were invested only in ethical, interest-free assets, such as commodities and mutual funds. We kept it to a simple statement users could understand at a glance, rather than financial or religious terminology.",
         alternatives:
           "Formal proof, such as an independent advisory board or a certification. We didn't pursue it at launch. Looking back, I think that was a mistake (see reflection).",
       },
@@ -125,7 +125,7 @@ export const yalla: CaseStudy = {
       },
       {
         title: "Investments",
-        body: "Non-interest commodity and mutual fund investments from ₦50,000, with returns shown honestly as non-guaranteed.",
+        body: "Ethical, interest-free commodity and mutual fund investments from ₦50,000, with returns shown honestly as non-guaranteed.",
       },
     ],
     gallery: [],
@@ -137,7 +137,7 @@ export const yalla: CaseStudy = {
       "We launched on the App Store and Play Store within the planned year. In the first month we reached about 400 users, 40% of the founder's 1,000-user target, with no elaborate marketing campaign behind the launch. In the first two months, users deposited ₦5M, and investors were impressed by both the idea and the product.",
       "Running the build process mattered as much as designing the app. Before I stepped in, QA feedback went through the engineers and stalled. Bugs and improvements took 3–4 days to resolve. I became the single point of contact. I took feedback from the QA tester, turned it into tasks for the right developer, followed up, and reported back. Resolution time dropped to 1–2 days.",
       "App store ratings were mixed, around 3–4 stars. Users loved the idea and the solution but wanted smoother processes and more features. That was a clear roadmap we never got to build.",
-      "Yalla later stopped operating. The product worked, but the business model didn't. Without interest, the only way to pay returns was to invest users' money in non-interest assets profitably, and the founder couldn't find a way to do that at a sustainable margin.",
+      "Yalla later stopped operating. The product worked, but the business model didn't. Without interest, the only way to pay returns was to invest users' money in ethical, interest-free assets profitably, and the founder couldn't find a way to do that at a sustainable margin.",
     ],
   },
 
@@ -145,7 +145,7 @@ export const yalla: CaseStudy = {
     heading: "What I learned.",
     learnings: [
       "Design the business model, not just the experience. Our users and our UX were validated. What failed was how we would invest deposits profitably without interest. Next time I'd push for research on the business side as early as user research, and I'd test the riskiest assumption first, even when it isn't a design question.",
-      "A promise isn't proof. We told users their money was invested in non-interest assets, but we never showed them. For a product like this, the non-interest claim is the core of the product's value, so it needs evidence. Today I'd design for verifiable trust: a named advisory board or certification on the home screen, a plain-language view of where each plan's money is invested, a simple explainer of how profit is shared, and a non-interest label on every plan.",
+      "A promise isn't proof. We told users their money was invested in ethical, interest-free assets, but we never showed them. For a product like this, that claim is the core of the product's value, so it needs evidence. Today I'd design for verifiable trust: a named advisory board or certification on the home screen, a plain-language view of where each plan's money is invested, a simple explainer of how profit is shared, and an ethical and interest-free label on every plan.",
       "Launch needs distribution. We cut marketing to ship on time, and reached 40% of the target on product and word of mouth alone. I'd now treat acquisition as part of the product plan, not something that happens after launch.",
       "Owning the feedback loop is design work too. Halving bug turnaround came from fixing who talks to whom, not from a tool. It's the clearest example I have of a process change having a product-level impact.",
     ],
