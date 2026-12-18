@@ -17,7 +17,7 @@ const instrumentSans = Instrument_Sans({
 });
 
 const description =
-  "Product designer in fintech, legal tech, proptech and marketplaces. Case studies from a halal savings app, a property management platform and an automotive marketplace.";
+  "Product designer in fintech, legal tech, proptech and marketplaces. Case studies from a non-interest savings app, a property management platform and an automotive marketplace.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

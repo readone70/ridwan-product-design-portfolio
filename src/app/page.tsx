@@ -57,7 +57,7 @@ export default function Home() {
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-60 motion-reduce:hidden" />
               <span className="relative inline-flex size-2 rounded-full bg-emerald-500" />
             </span>
-            {site.role}{site.currentCompany && ` at ${site.currentCompany}`} · <T>{site.location}</T>
+            {site.role} · <T>{site.location}</T>
           </p>
         </Reveal>
         <Reveal delay={80}>

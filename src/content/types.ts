@@ -136,8 +136,6 @@ export type Principle = { title: string; body: string };
 export type Site = {
   name: string;
   role: string;
-  /** Current employer, shown next to the role in the hero. */
-  currentCompany?: string;
   location: string;
   heroTitle: string;
   heroSubtitle: string;

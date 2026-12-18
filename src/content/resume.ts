@@ -16,14 +16,14 @@ export type ResumeRole = {
 export const resume = {
   headline: "Product Designer: fintech, legal tech, proptech and marketplaces",
   summary:
-    "Product designer who designs products people trust with their money, homes and purchases. I work end to end, from user research and information architecture to high-fidelity UI and design systems, and I stay close to engineering and QA through launch. Founding-team experience taking a halal savings and investment app from concept to market.",
+    "Product designer who designs products people trust with their money, homes and purchases. I work end to end, from user research and information architecture to high-fidelity UI and design systems, and I stay close to engineering and QA through launch. Founding-team experience taking a non-interest savings and investment app from concept to market.",
 
   experience: [
     {
       company: "Stecs",
       role: "Product Designer",
       period: "2026 – Present",
-      context: "Shariah-compliant digital bank: payments, savings and ethical investments",
+      context: "Non-interest digital bank: payments, savings and ethical investments",
       bullets: [
         "Redesigned the savings vault flow, where customers save towards goals in locked or flexible vaults.",
       ],
@@ -72,7 +72,7 @@ export const resume = {
       company: "Yalla",
       role: "Product Designer & Product Team Co-lead (Founding team)",
       period: "2022",
-      context: "Non-interest, halal savings and investment app",
+      context: "Non-interest savings and investment app",
       bullets: [
         "Took the app from concept to launch on iOS and Android in 12 months, reaching ₦5M in user deposits in the first two months.",
         "Reached about 400 users (40% of a 1,000-user target) in the first month after launch.",
@@ -92,7 +92,7 @@ export const resume = {
     { group: "Product", items: "Product strategy, stakeholder alignment, requirements, QA coordination" },
     { group: "UX", items: "User interviews, journey mapping, information architecture, user flows, prototyping" },
     { group: "UI", items: "Mobile (iOS & Android), web apps & dashboards, design systems, UX writing" },
-    { group: "Domains", items: "Fintech & Islamic finance, legal tech, proptech, marketplaces" },
+    { group: "Domains", items: "Fintech & non-interest finance, legal tech, proptech, marketplaces" },
     { group: "Tools", items: "Figma" },
   ],
 };
